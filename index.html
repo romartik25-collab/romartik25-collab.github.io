@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>romartik25 — сайты для малого бизнеса в Минске</title>
-<meta name="description" content="Создаю современные сайты для малого бизнеса в Минске. Кофейни, парикмахерские, шиномонтаж, репетиторы, аптеки. Адаптивные сайты под ключ.">
+<meta name="description" content="Создаю современные сайты для малого бизнеса в Минске. Помогаю представить ваши услуги в интернете и сделать связь с клиентами проще.">
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -88,7 +88,6 @@ h2{font:900 clamp(32px,6.5vw,60px)/1.02 var(--font);letter-spacing:-.045em;margi
 .pcard p{font-size:16px;color:#444}
 .pcard a{display:inline-block;margin-top:14px;font-weight:800;text-decoration:none;background:var(--yellow);padding:8px 18px;border-radius:99px}
 .pcard a:hover{background:var(--black);color:var(--white)}
-.pcard.soon{border-style:dashed;background:transparent}
 
 /* услуги */
 .sgrid{display:grid;gap:16px}
@@ -179,7 +178,7 @@ footer{background:var(--black);color:#8f8f8f;padding:26px 0 40px;font-size:14px}
     <div class="wrap">
       <span class="tag"><b></b>Веб-разработчик · Минск</span>
       <h1>Сайты для <mark>малого бизнеса</mark></h1>
-      <p class="lead">Создаю современные сайты для малого бизнеса. Помогаю бизнесу представить свои услуги в интернете. Разрабатываю удобные и адаптивные сайты для компаний и частных специалистов.</p>
+      <p class="lead">Создаю современные сайты для бизнеса в Минске. Помогаю представить ваши услуги в интернете и сделать связь с клиентами проще.</p>
       <div class="btns">
         <a class="btn y" href="#work">Смотреть работы</a>
         <a class="btn" href="https://t.me/kdksmst" target="_blank" rel="noopener">Написать в Telegram</a>
@@ -200,8 +199,8 @@ footer{background:var(--black);color:#8f8f8f;padding:26px 0 40px;font-size:14px}
   <section id="about" class="about">
     <div class="wrap rv">
       <span class="num">01 — ОБО МНЕ</span>
-      <h2>Делаю просто и по делу</h2>
-      <p>Создаю сайты для небольших заведений в Минске. Клиент находит вас в интернете, смотрит меню или прайс и сразу связывается с вами. Для этого и нужен сайт.</p>
+      <h2>Делаю сайты, которые работают</h2>
+      <p>Создаю сайты для небольших заведений в Минске. Клиент находит вас в интернете, смотрит меню или прайс и сразу связывается с вами.</p>
       <p>Разрабатываю удобные и адаптивные сайты для компаний и частных специалистов. Знаю, что нужно бизнесу: адрес, часы работы, цены, фото и кнопка «Позвонить».</p>
       <ul class="chips"><li>Минск</li><li>Современный дизайн</li><li>Быстро открывается</li><li>Под любой телефон</li></ul>
     </div>
@@ -253,14 +252,6 @@ footer{background:var(--black);color:#8f8f8f;padding:26px 0 40px;font-size:14px}
             <p>Простой сайт для шиномонтажа: статус «Сейчас открыто», прайс, адрес с маршрутом и большая кнопка «Позвонить».</p>
           </div>
           <a href="https://romartik25-collab.github.io/shinomontazh/" target="_blank" rel="noopener">Открыть сайт</a>
-        </article>
-
-        <article class="pcard soon">
-          <div>
-            <span class="meta">Демо-проект · Кофейня</span>
-            <h3>One More</h3>
-            <p>Яркий сайт с вкладками меню и живым счётчиком чашек. Скоро онлайн.</p>
-          </div>
         </article>
 
       </div>
@@ -396,7 +387,6 @@ if('IntersectionObserver' in window){
   var f=document.getElementById('calc'),sum=document.getElementById('sum'),sub=document.getElementById('sub'),go=document.getElementById('go');
   function calc(){
     var t=f.querySelector('[name=t]:checked'),s=f.querySelector('[name=s]:checked');
-    // Показываем акционную цену по умолчанию
     sum.textContent=PRICE_PROMO+' BYN';
     sub.textContent=s?'специальная цена для первых 3 клиентов + '+SUPPORT+' BYN/мес за поддержку':'специальная цена для первых 3 клиентов (обычная — '+PRICE_REGULAR+' BYN)';
     
